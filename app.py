@@ -1,5 +1,3 @@
-#Changes madertgtg
-
 from flask import Flask, request, jsonify
 from flask_pymongo import PyMongo
 from bson.objectid import ObjectId
