@@ -2,7 +2,6 @@
 
 from flask import Flask, request, jsonify
 from flask_pymongo import PyMongo
- return none 
 from bson.objectid import ObjectId
 import socket
 app = Flask(__name__)
