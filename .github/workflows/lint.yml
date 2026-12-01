@@ -14,7 +14,8 @@ jobs:
       - name: Check the code/clone the code
         uses: actions/checkout@v7 #clones the repository that triggered the workflow into the runner's workspace
         with:
-          repository: /github-action-practice/
+          repository: /workflows/app.py
+          path: external-repo
 
       - name: Install Linter
         run: pip install ruff
