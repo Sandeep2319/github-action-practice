@@ -1,1 +1,25 @@
+#workflow
+
+name: Hello
+
+#on tells when the workflow will runs
+on: 
+  workflow_dispatch: 
+
+  
+#jobs tells what the workflow should do 
+jobs:
+#list jobs (give indentaion)
+  say-hello:
+  #Creates an ephermal container with ubuntu running
+    runs-on: ubuntu-latest
+    steps:
+      - name: Says hellp to sandeep
+        run: echo " hello sandeep "
+   
+#steps
+
+
+
+#actions
 
