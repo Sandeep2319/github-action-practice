@@ -13,7 +13,10 @@ jobs:
     steps:
       - name: Check the code/clone the code
         uses: actions/checkout@v7 #clones the repository that triggered the workflow into the runner's workspace
-
+      - name: set up python
+        uses: action/setup-python@v5
+        with:
+          python-version: '3.11'
           
 
       - name: Install Linter
